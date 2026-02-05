@@ -1,0 +1,3 @@
+[submodule "06-deployment/streamlit-apps/online-retail-dashboard"]
+	path = 06-deployment/streamlit-apps/online-retail-dashboard
+	url = https://github.com/Doha-Ahmed-E/Online-Retail.git

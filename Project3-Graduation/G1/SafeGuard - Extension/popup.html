@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SafeGuard</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <h1>SafeGuard</h1>
+        <p class="subtitle">Protection from cyber bullying</p>
+      </div>
+      
+      <div id="loading" class="loading">
+        <div class="spinner"></div>
+        <p>Loading...</p>
+      </div>
+
+      <!-- results -->
+      <div id="results" class="results hidden">
+        <!-- safety status -->
+        <div id="safetyStatus" class="safety-status">
+          <h2 id="statusText">Safe Page</h2>
+        </div>
+
+        <!-- statistics -->
+        <div class="stats-container">
+          <div class="stat-card">
+            <div class="stat-number" id="totalTexts">0</div>
+            <div class="stat-label">Total text</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number safe" id="safeTexts">0</div>
+            <div class="stat-label">Safe text</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number danger" id="bullyingTexts">0</div>
+            <div class="stat-label">Bullying text</div>
+          </div>
+        </div>
+
+        <!-- Percentage -->
+        <div class="percentage-container">
+          <div class="percentage-label">
+            <span>Bullying text percentage </span>
+            <span id="percentageValue" class="percentage-value">0%</span>
+          </div>
+          <div class="percentage-bar">
+            <div id="percentageFill" class="percentage-fill"></div>
+          </div>
+        </div>
+
+        <!-- Bullying types -->
+        <div id="bullyingTypes" class="bullying-types hidden">
+          <h3>Types of bullying text presents:</h3>
+          <div id="typesList" class="types-list"></div>
+        </div>
+
+        <!-- Examples -->
+        <div id="examplesSection" class="examples-section hidden">
+          <h3>Example of bullying text presents:</h3>
+          <div id="examplesList" class="examples-list"></div>
+        </div>
+
+        <!-- Actions -->
+        <div class="actions">
+          <button id="analyzeBtn" class="btn btn-primary">Analyze Again</button>
+          <button id="dashboardBtn" class="btn btn-secondary">Dashboard</button>
+        </div>
+      </div>
+
+      <!-- Error state -->
+      <div id="error" class="error hidden">
+        <h3>Error happen</h3>
+        <p id="errorMessage"></p>
+        <button id="retryBtn" class="btn btn-primary">Try again</button>
+      </div>
+
+      <!-- Footer -->
+      <div class="footer">
+        <p>Happy to help!</p>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

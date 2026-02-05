@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeGuard - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <header class="dashboard-header">
+            <div class="header-content">
+                <h1> SafeGuard - Dashboard </h1>
+                <p class="subtitle">Protection from cyber bullying</p>
+            </div>
+            <div class="header-actions">
+                <button id="clearHistoryBtn" class="btn btn-danger">Delete  </button>
+                <button id="exportBtn" class="btn btn-secondary">Export  </button>
+            </div>
+        </header>
+
+        <!-- Stats Overview -->
+        <section class="stats-overview">
+            <div class="stat-box">
+                <div class="stat-icon">📊</div>
+                <div class="stat-content">
+                    <h3 id="totalPagesAnalyzed">0</h3>
+                    <p>Total page </p>
+                </div>
+            </div>
+            <div class="stat-box">
+                <div class="stat-icon">✅</div>
+                <div class="stat-content">
+                    <h3 id="safePages">0</h3>
+                    <p>Safe page </p>
+                </div>
+            </div>
+            <div class="stat-box warning">
+                <div class="stat-icon">⚠️</div>
+                <div class="stat-content">
+                    <h3 id="warningPages">0</h3>
+                    <p>Warning</p>
+                </div>
+            </div>
+            <div class="stat-box danger">
+                <div class="stat-icon">🚫</div>
+                <div class="stat-content">
+                    <h3 id="dangerPages">0</h3>
+                    <p> Danger pages</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Charts Section -->
+        <section class="charts-section">
+            <div class="chart-container">
+                <h2>Cyber Bulling vs Time    </h2>
+                <canvas id="timeChart"></canvas>
+            </div>
+            <div class="chart-container">
+                <h2>Types of bullying  </h2>
+                <canvas id="typesChart"></canvas>
+            </div>
+        </section>
+
+        <!-- Recent Activity -->
+        <section class="recent-activity">
+            <h2>Recent activity  </h2>
+            <div id="activityList" class="activity-list">
+                <!-- Will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Most Dangerous Sites -->
+        <section class="dangerous-sites">
+            <h2>Most dangerous-sites   </h2>
+            <div id="dangerousSitesList" class="sites-list">
+                <!-- Will be populated by JS -->
+            </div>
+        </section>
+
+        <!-- Empty State -->
+        <div id="emptyState" class="empty-state hidden">
+            <div class="empty-icon">📊</div>
+            <h3>Empty state   </h3>
+           
+        </div>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+            <p>Happy to help</p>
+        </footer>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
